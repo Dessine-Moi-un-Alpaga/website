@@ -99,7 +99,7 @@ jobs:
 
     - name: Deploy API documentation
       background: true
-      continue-on-error: true
+      continue-on-error: true # actions/deploy-pages has been moody lately...
       uses: ./.github/actions/api-docs
       with:
         path: ${{ github.workspace }}/app/build/dokka/html
