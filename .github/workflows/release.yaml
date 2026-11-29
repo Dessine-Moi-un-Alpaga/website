@@ -57,7 +57,7 @@ jobs:
         key: firebase-tools-${{ hashFiles('firebase-emulator/package-lock.json') }}
         path: ~/.cache/firebase/emulators
 
-    - name: Set Up Terraform
+    - name: Set up Terraform
       background: true
       id: terraform
       uses: ./.github/actions/setup-terraform
@@ -104,7 +104,7 @@ jobs:
       with:
         path: ${{ github.workspace }}/app/build/dokka/html
 
-    - name: Perform SonarCloud Analysis
+    - name: Perform SonarCloud analysis
       background: true
       uses: ./.github/actions/sonar
       with:
@@ -114,7 +114,7 @@ jobs:
         ref-name: ${{ github.ref_name}}
         token: ${{ secrets.SONARCLOUD_TOKEN }}
 
-    - name: Expose GitHub Runtime
+    - name: Expose GitHub runtime
       uses: actions/github-script@v9
       with:
         script: |
@@ -128,7 +128,7 @@ jobs:
         service_account: terraform@${{ vars.GOOGLE_PROJECT }}.iam.gserviceaccount.com
         workload_identity_provider: projects/${{ vars.GOOGLE_PROJECT_NUMBER }}/locations/global/workloadIdentityPools/github-actions-workflows/providers/github-actions
 
-    - name: Wait for Release Dependencies
+    - name: Wait for release dependencies
       wait:
       - docker-buildx
       - semantic-release

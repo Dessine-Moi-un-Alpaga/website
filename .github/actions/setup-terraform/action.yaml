@@ -1,5 +1,5 @@
 name: setup-terraform
-description: Sets Up Terraform
+description: Sets up Terraform
 inputs:
   cache-directory:
     description: The path to the Terraform plugin cache
