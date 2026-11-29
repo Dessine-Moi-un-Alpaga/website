@@ -1,5 +1,5 @@
 name: sonar
-description: Performs Sonarcloud Analysis
+description: Performs Sonarcloud analysis
 inputs:
   commit:
     description: The commit to consider
