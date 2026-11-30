@@ -1,7 +1,7 @@
 package com.dessinemoiunalpaga.website.adapters.email.jakarta.mail
 
 import com.dessinemoiunalpaga.website.domain.ports.MailException
-import com.dessinemoiunalpaga.website.domain.ports.SendEmail
+import com.dessinemoiunalpaga.website.domain.ports.EmailSender
 import com.dessinemoiunalpaga.website.domain.Email
 import com.dessinemoiunalpaga.website.i18n.Messages
 import jakarta.mail.Message
@@ -16,7 +16,7 @@ import java.util.Properties
 
 class JakartaMailService(
     private val properties: JakartaMailProperties,
-) : SendEmail {
+) : EmailSender {
 
     private val session: Session by lazy {
         Session.getInstance(configuration())

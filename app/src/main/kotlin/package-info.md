@@ -21,8 +21,7 @@ Implementations of the use cases dedicated to displaying web pages.
 
 # Package com.dessinemoiunalpaga.website.application.usecases
 
-Names of the functionalities offered to an external user. In a nutshell: showing web pages and managing their content,
-as well as sending emails.
+Names of the functionalities offered to an external user.
 
 # Package com.dessinemoiunalpaga.website.domain
 
