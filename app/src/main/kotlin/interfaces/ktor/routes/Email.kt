@@ -1,7 +1,7 @@
 package com.dessinemoiunalpaga.website.interfaces.ktor.routes
 
 import com.dessinemoiunalpaga.website.domain.ports.MailException
-import com.dessinemoiunalpaga.website.domain.ports.SendEmail
+import com.dessinemoiunalpaga.website.domain.ports.EmailSender
 import com.dessinemoiunalpaga.website.domain.Email
 import io.github.oshai.kotlinlogging.KotlinLogging
 import io.ktor.http.HttpStatusCode
@@ -21,7 +21,7 @@ private val logger = KotlinLogging.logger {}
  * - `POST /api/email`
  */
 fun Application.emailRoute() {
-    val service: SendEmail by dependencies
+    val service: EmailSender by dependencies
 
     routing {
         install(RequestValidation) {

@@ -2,7 +2,7 @@ package com.dessinemoiunalpaga.website.domain.ports
 
 import com.dessinemoiunalpaga.website.domain.Email
 
-fun interface SendEmail {
+fun interface EmailSender {
 
     /**
      * @throws MailException when an error occurs trying to send an email
