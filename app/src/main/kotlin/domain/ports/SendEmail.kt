@@ -1,4 +1,4 @@
-package com.dessinemoiunalpaga.website.application.usecases
+package com.dessinemoiunalpaga.website.domain.ports
 
 import com.dessinemoiunalpaga.website.domain.Email
 
