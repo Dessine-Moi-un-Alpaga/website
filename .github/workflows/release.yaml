@@ -17,7 +17,7 @@ jobs:
       JAVA_VERSION: 25
       NODE_VERSION: 26
       SEMANTIC_RELEASE_VERSION: 26
-      TERRAFORM_VERSION: 1.17.2
+      TERRAFORM_VERSION: 1.17.3
     environment: ${{ github.ref_name == 'main' && 'production' || 'development' }}
     steps:
 
