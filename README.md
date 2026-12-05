@@ -23,7 +23,7 @@
 [![Terraform](https://img.shields.io/badge/terraform-1.17.3-darkred.svg?logo=terraform)](http://terraform.io)
 [![Gradle](https://img.shields.io/badge/gradle-9.9.3-darkgreen.svg?logo=gradle)](http://gradle.org)
 [![GrralVM](https://img.shields.io/badge/graalvm-25.6.5.1-blue.svg?logo=openjdk)](http://graalvm.org)
-[![Kotlin](https://img.shields.io/badge/kotlin-2.4.21-darkblue.svg?logo=kotlin)](http://kotlinlang.org)
+[![Kotlin](https://img.shields.io/badge/kotlin-2.5.0-darkblue.svg?logo=kotlin)](http://kotlinlang.org)
 [![Ktor](https://img.shields.io/badge/ktor-3.6.2-red.svg)](http://ktor.io)
 
 # What is this?

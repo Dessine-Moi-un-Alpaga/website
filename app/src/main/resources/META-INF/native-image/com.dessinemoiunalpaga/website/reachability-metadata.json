@@ -1,15 +1,6 @@
 {
   "reflection": [
     {
-      "type": "apple.security.AppleProvider",
-      "methods": [
-        {
-          "name": "<init>",
-          "parameterTypes": []
-        }
-      ]
-    },
-    {
       "type": "com.dessinemoiunalpaga.website.adapters.email.jakarta.mail.JakartaMailProperties"
     },
     {
@@ -175,9 +166,6 @@
       ]
     },
     {
-      "type": "com.dessinemoiunalpaga.website.application.usecases.SendEmail"
-    },
-    {
       "type": "com.dessinemoiunalpaga.website.application.usecases.ShowAnimalPage"
     },
     {
@@ -293,6 +281,9 @@
           "parameterTypes": []
         }
       ]
+    },
+    {
+      "type": "com.dessinemoiunalpaga.website.domain.ports.EmailSender"
     },
     {
       "type": "com.dessinemoiunalpaga.website.interfaces.kotlinx.html.TemplateProperties"
@@ -1331,10 +1322,10 @@
       "glob": "static/assets/css/escape-velocity/main.css"
     },
     {
-      "glob": "static/assets/css/spin.js/spin.css"
+      "glob": "static/assets/css/main.css"
     },
     {
-      "glob": "static/assets/css/main.css"
+      "glob": "static/assets/css/spin.js/spin.css"
     },
     {
       "glob": "static/assets/icons/apple-touch-icon.png"
