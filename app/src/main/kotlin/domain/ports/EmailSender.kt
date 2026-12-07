@@ -10,4 +10,4 @@ fun interface EmailSender {
     suspend fun send(email: Email)
 }
 
-class MailException(cause: Throwable?) : Exception(cause)
+class MailException(cause: Throwable) : Exception(cause)
