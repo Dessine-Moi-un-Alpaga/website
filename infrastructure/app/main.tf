@@ -121,7 +121,7 @@ resource "google_cloud_run_v2_service" "cloud_run_service" {
 
     scaling {
       min_instance_count = 0
-      max_instance_count = 4
+      max_instance_count = 2
     }
   }
 }
