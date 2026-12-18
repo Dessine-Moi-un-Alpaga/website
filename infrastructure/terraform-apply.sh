@@ -1,9 +1,16 @@
 #!/usr/bin/env sh
 
+set -e
 terraform init
-terraform plan
 
-if [ "$?" = "2" ]
+set +e
+terraform plan
+PLAN_RESULT="$?"
+set -e
+
+if [ "${PLAN_RESULT}" = "2" ]
 then
   terraform apply
+else
+  exit ${PLAN_RESULT}
 fi
