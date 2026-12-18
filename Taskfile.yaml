@@ -30,12 +30,8 @@ tasks:
   release:
     desc: Performs a release, pusblishes it and deploys it to Google Cloud Run
     cmds:
-    - task: infrastructure:infra:init
-    - task: infrastructure:infra:plan
     - task: infrastructure:infra:apply
     - task: app:push
-    - task: infrastructure:app:init
-    - task: infrastructure:app:plan
     - task: infrastructure:app:apply
     preconditions:
     - sh: '[ "$CI" = "true" ]'
