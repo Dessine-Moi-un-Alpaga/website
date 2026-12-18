@@ -21,8 +21,8 @@ tasks:
           --push
           --tag {{.DOCKER_IMAGE}}:{{.VERSION}}
           --tag {{.DOCKER_IMAGE}}:{{.ENVIRONMENT}}
-          --cache-from type=gha,scope=main
-          --cache-to type=gha,mode=max,scope=main
+#          --cache-from type=gha,scope=main
+#          --cache-to type=gha,mode=max,scope=main
           .
     preconditions:
       - sh: '[ "$CI" = "true" ]'
