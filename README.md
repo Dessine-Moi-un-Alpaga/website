@@ -100,7 +100,7 @@ for deploying the application to Google Cloud Run from your local box or from Gi
 Start by authenticating with Google Cloud (using the aforementioned Organization Administrator account) and GitHub:
 
 ```shell
-$ gcloud auth login
+$ gcloud auth application-default login
 $ gh auth login
 ```
 
