@@ -3,7 +3,7 @@
     "port": "8181"
   },
   "devDependencies": {
-    "firebase-tools": "^15.35.0",
+    "firebase-tools": "^16.0.1",
     "wait-on": "^9.5.1"
   },
   "scripts": {
