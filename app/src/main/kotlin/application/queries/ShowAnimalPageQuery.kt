@@ -22,16 +22,14 @@ class ShowAnimalPageQuery(
         val animal = animals.find { it.id == id } ?: throw AggregateRootNotFound()
 
         PageModel(
-            title = "${Messages.dmua} :: ${animal.name}",
-            description = animal.pageDescription,
             animals = animals,
-            sections = listOf(
-                AnimalSectionModel(
-                    animal = animal,
-                    fiberAnalyses = fiberAnalyses.await(),
-                    id = "animal"
-                )
-            )
+            description = animal.pageDescription,
+            section = AnimalSectionModel(
+                animal,
+                fiberAnalyses = fiberAnalyses.await(),
+                id = "animal",
+            ),
+            title = "${Messages.dmua} :: ${animal.name}",
         )
     }
 }

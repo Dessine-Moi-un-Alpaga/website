@@ -28,16 +28,14 @@ class ShowNewsPageQuery(
         PageModel(
             animals = animals.await(),
             description = "",
-            title = "${Messages.dmua} :: ${capitalize(Messages.news)}",
             sections = articles.await().map { article ->
-                val model = ArticleSectionModel(
-                    article = article,
+                ArticleSectionModel(
+                    article,
                     color = COLORS[index % 2],
-                    id = "news-${index}"
+                    id = "news-${index++}"
                 )
-                index++
-                model
             },
+            title = "${Messages.dmua} :: ${capitalize(Messages.news)}",
         )
     }
 }

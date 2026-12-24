@@ -74,10 +74,10 @@ class ShowIndexPageQuery(
         )
 
         PageModel(
-            title = TITLE,
-            description = DESCRIPTION,
             animals = animals.await(),
-            sections = sections,
+            description = DESCRIPTION,
+            sections,
+            title = TITLE,
         )
     }
 }

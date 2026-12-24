@@ -28,15 +28,13 @@ class  ShowPhotoGalleryPageQuery(
         PageModel(
             animals = animals.await(),
             description = DESCRIPTION,
-            sections = listOf(
-                PhotoGallerySectionModel(
-                    color = SectionColor.WHITE,
-                    id = "photos",
-                    images = images.await(),
-                    sectionTitle = "${Messages.photos}",
-                    subtitle = "${Messages.photoGallerySubtitle}",
-                    title = "${Messages.photoGalleryTitle}",
-                )
+            section = PhotoGallerySectionModel(
+                color = SectionColor.WHITE,
+                id = "photos",
+                images = images.await(),
+                sectionTitle = "${Messages.photos}",
+                subtitle = "${Messages.photoGallerySubtitle}",
+                title = "${Messages.photoGalleryTitle}",
             ),
             title = TITLE,
         )
