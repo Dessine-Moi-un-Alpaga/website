@@ -4,7 +4,7 @@ set -e
 terraform init
 
 set +e
-terraform plan
+terraform plan -detailed-exitcode
 PLAN_RESULT="$?"
 set -e
 
