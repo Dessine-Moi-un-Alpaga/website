@@ -21,6 +21,7 @@ tasks:
           --push
           --tag {{.DOCKER_IMAGE}}:{{.VERSION}}
           --tag {{.DOCKER_IMAGE}}:{{.ENVIRONMENT}}
+          --cache-from type=gha
           --cache-to type=gha,mode=max
           .
     preconditions:
