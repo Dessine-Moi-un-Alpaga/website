@@ -7,7 +7,7 @@ import com.dessinemoiunalpaga.website.domain.Animal
  */
 class PageModel(
     animals: List<Animal>,
-    val description: String,
+    val description: String = "",
     /**
      * The page contents, organized as sections.
      */
@@ -21,7 +21,7 @@ class PageModel(
 
     constructor(
         animals: List<Animal>,
-        description: String,
+        description: String = "",
         section: SectionModel,
         title: String,
     ) : this(animals, description, listOf(section), title)

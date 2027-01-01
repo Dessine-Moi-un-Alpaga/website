@@ -12,8 +12,6 @@ import com.dessinemoiunalpaga.website.libs.kotlin.i18n.capitalize
 import kotlinx.coroutines.async
 import kotlinx.coroutines.coroutineScope
 
-private const val DESCRIPTION = ""
-
 private val TITLE = "${Messages.dmua} :: ${capitalize(Messages.photos)}"
 
 class  ShowPhotoGalleryPageQuery(
@@ -27,7 +25,6 @@ class  ShowPhotoGalleryPageQuery(
 
         PageModel(
             animals = animals.await(),
-            description = DESCRIPTION,
             section = PhotoGallerySectionModel(
                 color = SectionColor.WHITE,
                 id = "photos",

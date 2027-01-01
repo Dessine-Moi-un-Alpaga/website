@@ -27,7 +27,6 @@ class ShowNewsPageQuery(
 
         PageModel(
             animals = animals.await(),
-            description = "",
             sections = articles.await().map { article ->
                 ArticleSectionModel(
                     article,
